@@ -1,0 +1,28 @@
+{
+  "name": "faceless-academy-clone",
+  "version": "1.0.0",
+  "description": "YT Faceless Academy clone using TailwindCSS, DaisyUI, and GSAP animations",
+  "main": "index.html",
+  "author": "Alex Henry",
+  "license": "ISC",
+  "scripts": {
+    "start": "live-server --port=8080 --open=./index.html",
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.4",
+    "daisyui": "^3.3.0",
+    "gsap": "^3.13.0",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {},
+  "keywords": [
+    "TailwindCSS",
+    "DaisyUI",
+    "GSAP",
+    "YouTube",
+    "Website",
+    "Clone"
+  ]
+}
